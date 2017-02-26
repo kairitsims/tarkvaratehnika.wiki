@@ -9,9 +9,9 @@ Esimeses iteratsioonis luuakse põhifunktsionaalsus, milleks on erinevatele liha
 
 * Kasutajana tahan ma vaadata erinevatele lihsagruppidele suunatud harjutusi, et saada heasse vormi kodustes tingimustes säästes aega ja raha.
     - Luua andmebaas.
-        Vastutaja: Kairit
-        Mahuhinnang: 2h
-        Tähtaeg: 27.02
+        Vastutaja: Kairit  
+        Mahuhinnang: 2h  
+        Tähtaeg: 27.02  
     - Luua iga lihasgrupi jaoks andmebaasi tabel(veerud nimetus, korduste arv, kirjeldus, pilt).
         Vastutaja: Kairit
         Mahuhinnang: 3h
