@@ -8,44 +8,44 @@ Esimeses iteratsioonis luuakse põhifunktsionaalsus, milleks on erinevatele liha
 # Esimene iteratsioon user storydena:
 
 * Kasutajana tahan ma vaadata erinevatele lihsagruppidele suunatud harjutusi, et saada heasse vormi kodustes tingimustes säästes aega ja raha.
-    - Luua andmebaas.
+    - Luua andmebaas.  
         Vastutaja: Kairit  
         Mahuhinnang: 2h  
         Tähtaeg: 27.02  
-    - Luua iga lihasgrupi jaoks andmebaasi tabel(veerud nimetus, korduste arv, kirjeldus, pilt).
-        Vastutaja: Kairit
-        Mahuhinnang: 3h
-        Tähtaeg: 27.02
-    - Otsida erinevaid harjutusi, et igas tabelis oleks vähemalt 5 harjutust. 
-        Vastutaja: Raido
-        Mahuhinnang: 6h
-        Tähtaeg: 01.03
-    - Kirjutada java kood, mis võtab andmebaasist harjutusi ning kuvab neid html lehele.
-        Vastutaja: Tanel
-        Mahuhinnang: 30h
-        Tähtaeg: 08.03
+    - Luua iga lihasgrupi jaoks andmebaasi tabel(veerud nimetus, korduste arv, kirjeldus, pilt).  
+        Vastutaja: Kairit  
+        Mahuhinnang: 3h  
+        Tähtaeg: 27.02  
+    - Otsida erinevaid harjutusi, et igas tabelis oleks vähemalt 5 harjutust.   
+        Vastutaja: Raido  
+        Mahuhinnang: 6h  
+        Tähtaeg: 01.03  
+    - Kirjutada java kood, mis võtab andmebaasist harjutusi ning kuvab neid html lehele.  
+        Vastutaja: Tanel  
+        Mahuhinnang: 30h  
+        Tähtaeg: 08.03  
 * Kasutajana tahan ma registreerida kasutajaks, et hiljem salvestada oma tehtud trenne. 
-    - Luua andmebaasi kasutajate tabel(veerud kasutajanimi, parool. ees- ja perekonnanimi, email)
-        Vastutaja: Tanel
-        Mahuhinnang: 1h
-        Tähtaeg: 27.02
-    - Kirjutada java kood, mis võtab html lehelt registreerimise vormi sisu ja salvestab selle andmebaasi.
-        Vastutaja: Kairit
-        Mahuhinnang: 30h
-        Tähtaeg: 08.03
+    - Luua andmebaasi kasutajate tabel(veerud kasutajanimi, parool. ees- ja perekonnanimi, email)  
+        Vastutaja: Tanel  
+        Mahuhinnang: 1h  
+        Tähtaeg: 27.02  
+    - Kirjutada java kood, mis võtab html lehelt registreerimise vormi sisu ja salvestab selle andmebaasi.  
+        Vastutaja: Kairit  
+        Mahuhinnang: 30h  
+        Tähtaeg: 08.03  
 * Kasutajana tahan ma leheküljele sisse logida, et hiljem mu tehtud trennid salvestuksid. 
-    - Kirjutada java kood, mis võtab html lehelt sisse logimise vormi sisu ja kontrollib, kas selline kasutaja on andmebaasis.
-        Vastutaja: Raido
-        Mahuhinnang: 30h
-        Tähtaeg: 08.03
+    - Kirjutada java kood, mis võtab html lehelt sisse logimise vormi sisu ja kontrollib, kas selline kasutaja on andmebaasis.  
+        Vastutaja: Raido  
+        Mahuhinnang: 30h  
+        Tähtaeg: 08.03  
 
 # Raport tehtud tööde kohta alates aine algusest:
-Kairit - 
-Tanel - 
-Raido - 
+Kairit -   
+Tanel -   
+Raido -   
 
 # Projekti seis ja probleemid:
-Olemas on html lehed. Proovisime tööle saada ka spring booti, aureliat ja andmebaasi. 
+Olemas on html lehed. Proovisime tööle saada ka spring booti, aureliat ja andmebaasi.   
 
 Probleemid:
 * Mida valida spring bootist? (Pragu valisime need, mis õppevideos)
