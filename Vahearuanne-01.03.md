@@ -41,13 +41,13 @@ Esimeses iteratsioonis luuakse põhifunktsionaalsus, milleks on erinevatele liha
 
 # Raport tehtud tööde kohta alates aine algusest:
 Kairit -   
-Tanel -   
+Tanel - sisselogimisvormi prototüüp, kasutajakonto loomiseks mõeldud lehe prototüüp, excersices.html lehe esialgne prototüüp, springbooti projekti loomine õppevideo abil.   
 Raido -   
 
 # Projekti seis ja probleemid:
 Olemas on html lehed. Proovisime tööle saada ka spring booti, aureliat ja andmebaasi.   
 
-Probleemid:
+Probleemid, millega vajame abi:
 * Mida valida spring bootist? (Pragu valisime need, mis õppevideos)
 * Kuidas ühendada aurelia?
 * Kuhu kirjutada java kood? Kuhu html?
