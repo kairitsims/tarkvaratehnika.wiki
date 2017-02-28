@@ -20,7 +20,9 @@ Kõik töö protsessid või nende sammud, mis ei anna lisaväärtust kliendile o
 
 6. Me ei tohi ressurssi raisata.
 Peame silmas, et me ei raiskaks ressurssi  ega kulutaks aega ebavajalikule. Teeme kindlaks, mis on vajalik ja mis mitte.
-Raiskamist ennetades püüame silmas pidada järgnevaid punkte, mis raiskamist põhjustavad:
+Raiskamist ennetades püüame silmas pidada järgnevaid punkte, mis raiskamist põhjustavad:  
+
+
 * ebavajalik kood või funktsionaalsus
 * alustatakse rohkem kui suudetakse lõpule viia
 * hilinemine tarkvara arendus protsessis
