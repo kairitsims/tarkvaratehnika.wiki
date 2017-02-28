@@ -40,7 +40,7 @@ Esimeses iteratsioonis luuakse põhifunktsionaalsus, milleks on erinevatele liha
         Tähtaeg: 08.03  
 
 # Raport tehtud tööde kohta alates aine algusest:
-Kairit - prototüübi täiustamine ja disain. Aurelia projekti loomine. Andmebaasi loomine Accsessis. Vahearuande koostamine.
+Kairit - prototüübi täiustamine ja disain. Aurelia projekti loomine. Andmebaasi loomine Accsessis. Vahearuande koostamine.  
 Tanel - sisselogimisvormi prototüüp, kasutajakonto loomiseks mõeldud lehe prototüüp, excersices.html lehe esialgne prototüüp, springbooti projekti loomine õppevideo abil.   
 Raido -   
 
