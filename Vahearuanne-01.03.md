@@ -48,11 +48,8 @@ Raido -
 Olemas on html lehed. Proovisime tööle saada ka spring booti, aureliat ja andmebaasi.   
 
 Probleemid, millega vajame abi:
-* Mida valida spring bootist? (Pragu valisime need, mis õppevideos)
-* Kuidas ühendada aurelia?
-* Kuhu kirjutada java kood? Kuhu html?
 * Millist andmebaasisüsteemi kasutada?
-* Kust leida näidet, kuidas andmebaasi java koodiga ühendada?
+* Kuidas panna java kood andmebaasiga suhtlema?
 *
 *
 
