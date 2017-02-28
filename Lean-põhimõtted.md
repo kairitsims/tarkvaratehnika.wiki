@@ -34,7 +34,9 @@ Raiskamist ennetades püüame silmas pidada järgnevaid punkte, mis raiskamist p
 * ülesannete vahetamine
 
 
-7. Teadmiste loomine - Koodi kirjutades saame teadmisi. Programmeerimise puhul on teadmised tähtsaim (vara). Püüame järgida järgmist:
+7. Teadmiste loomine - Koodi kirjutades saame teadmisi. Programmeerimise puhul on teadmised tähtsaim (vara). Püüame järgida järgmist:  
+
+
 * paaris programmeerimine
 * koodi läbivaatamine (peale valmimist)
 * teadmiste jagamine tiimiliikmete vahel
