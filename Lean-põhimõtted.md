@@ -1,12 +1,12 @@
-1.Määratle, mis moodustab väärtuse kliendi seisukohast. Anname võimu töötajatele ning klientidele.
+1. Määratleme, mis moodustab väärtuse kliendi seisukohast.
 
-Teenust tuleb vaadelda kliendi vaatenurgast. Selle täiustamisel peame me alati juhinduma kliendi vajadustest ja soovidest. Julgustame programmeerijaid avastama, avaldama ja ise lahendama oma äranägemise järgi.
+Teenust tuleb vaadelda kliendi vaatenurgast. Selle täiustamisel peame me alati juhinduma kliendi vajadustest ja soovidest. 
 
-2.Määratle kõik sammud kogu protsessiahela ulatuses
+2. Määratleme kõik sammud kogu protsessiahela ulatuses.
 
-Kõik sammud teenuse kujunemise, turustamise ja pakkumise käigus peavad olema selgelt kirjeldatud ja vastavalt iga sammu nõudmisele planeeritud. See on kompleksne protsess.
+Kõik sammud teenuse kujunemise, turustamise ja pakkumise käigus peavad olema selgelt kirjeldatud ja planeeritud.
 
-3.Otsusta võimalikult hilja, aga samas tee kliendile kättesaadavaks nii kiiresti kui võimalik.
+3. Otsustame võimalikult hilja, aga samas teeme kliendile kättesaadavaks nii kiiresti kui võimalik.
 
 Parimad tulemused saavutakse tuginedes faktidele. Viivitame oluliste otsustega, kuni neid saab teha faktide põhjal. 
 
@@ -14,6 +14,6 @@ Parimad tulemused saavutakse tuginedes faktidele. Viivitame oluliste otsustega, 
 
 Struktureerime meeskonna tööd, toomaks esile üleüldisi ettevõtte väärtuseid. Kliendi "eilsed" soovid peavad olema täidetud "üleeile".
 
-5.Kõrvalda mittevajalikdud kulud ning püüdle täiuslikkuse poole 
+5. Kõrvaldame mittevajalikud kulud ning püüdleme täiuslikkuse poole 
 
- Kõik töö protsessid või nende sammud, mis ei anna lisaväärtust kliendile on raiskamine. Täiuslikuma saavutuse huvides peavad juhid ja töötajad protsesse pidevalt ning täpselt reguleerima.
+Kõik töö protsessid või nende sammud, mis ei anna lisaväärtust kliendile on raiskamine. Täiuslikuma saavutuse huvides peavad juhid ja töötajad protsesse pidevalt ning täpselt reguleerima.
