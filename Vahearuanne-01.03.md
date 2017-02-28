@@ -50,6 +50,6 @@ Olemas on html lehed. Proovisime tööle saada ka spring booti, aureliat ja andm
 Probleemid, millega vajame abi:
 * Millist andmebaasisüsteemi kasutada?
 * Kuidas panna java kood andmebaasiga suhtlema?
-*
-*
+* ...
+* ...
 
