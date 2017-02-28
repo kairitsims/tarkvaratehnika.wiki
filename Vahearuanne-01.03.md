@@ -44,12 +44,14 @@ Kairit - prototüübi täiustamine ja disain. Aurelia projekti loomine. Andmebaa
 Tanel - sisselogimisvormi prototüüp, kasutajakonto loomiseks mõeldud lehe prototüüp, excersices.html lehe esialgne prototüüp, springbooti projekti loomine õppevideo abil.   
 Raido -   
 
-# Projekti seis ja probleemid:
-Olemas on html lehed. Proovisime tööle saada ka spring booti, aureliat ja andmebaasi.   
+# Projekti seis/sisu ja probleemid:
+Olemas on prototüüp (html lehed).
+Aurelia töötab ja Spring boot töötab. Andmebaas on koos sisuga loodud (MS Accessis).
+Andmebaasi pole veel projektiga ühendatud.
 
 Probleemid, millega vajame abi:
 * Millist andmebaasisüsteemi kasutada?
-* Kuidas panna java kood andmebaasiga suhtlema?
+* Kuidas kirjutada andmebaasiga suhtlemiseks vajalikku java koodi?
 * ...
 * ...
 
