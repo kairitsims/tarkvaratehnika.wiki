@@ -42,7 +42,7 @@ Esimeses iteratsioonis luuakse põhifunktsionaalsus, milleks on erinevatele liha
 # Raport tehtud tööde kohta alates aine algusest:
 Kairit - prototüübi täiustamine ja disain. Aurelia projekti loomine. Andmebaasi loomine Accsessis. Vahearuande koostamine.  
 Tanel - sisselogimisvormi prototüüp, kasutajakonto loomiseks mõeldud lehe prototüüp, excersices.html lehe esialgne prototüüp, springbooti projekti loomine õppevideo abil.   
-Raido -   
+Raido - prototüübi täiustamine. Andmebaasidesse info otsimine ja täitmine. Github wiki koostamine.
 
 # Projekti seis/sisu ja probleemid:
 Olemas on prototüüp (html lehed).
