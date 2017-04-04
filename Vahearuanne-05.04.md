@@ -55,7 +55,7 @@ Tanel - Toitumise üles märkimise võimalus. Treeningute üles märkimise võim
 Raido - Toitumise ja treeningute üles märkimise võimalus. Treeningpäeviku tegemine. Cookied.  
 
 # Projekti seis/sisu ja probleemid:
-Oleme teise iteratisooniga graafikus. Teha on veel jäänud viimased pisiasjad.
+Oleme teise iteratisooniga graafikus. Teha on veel jäänud viimased pisiasjad. Teise iteratsiooni planeeritud funktsioonid on olemas ning töötavad.
 
 # Meeskonna areng:
 Tunneme end ühtse meeskonnana ning meeskonnatöö sujub hästi. Oleme väga palju saanud teada tarkvaraarenduse kohta Aurelias ja Springbooti abil.
