@@ -56,3 +56,6 @@ Raido - Toitumise ja treeningute üles märkimise võimalus. Treeningpäeviku te
 
 # Projekti seis/sisu ja probleemid:
 Oleme teise iteratisooniga graafikus. Teha on veel jäänud viimased pisiasjad.
+
+# Meeskonna areng
+Tunneme end ühtse meeskonnana ning meeskonnatöö sujub hästi. Oleme väga palju saanud teada tarkvaraarenduse kohta Aurelias ja Springbooti abil.
