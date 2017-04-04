@@ -58,4 +58,4 @@ Raido - Toitumise ja treeningute üles märkimise võimalus. Treeningpäeviku te
 Oleme teise iteratisooniga graafikus. Teha on veel jäänud viimased pisiasjad. Teise iteratsiooni planeeritud funktsioonid on olemas ning töötavad.
 
 # Meeskonna areng:
-Tunneme end ühtse meeskonnana ning meeskonnatöö sujub hästi. Oleme väga palju saanud teada tarkvaraarenduse kohta Aurelias ja Springbooti abil.
+Tunneme end ühtse meeskonnana ning meeskonnatöö sujub hästi. Oleme väga palju saanud teada tarkvaraarenduse kohta Aurelia ja Springbooti abil.
