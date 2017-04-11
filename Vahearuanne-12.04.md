@@ -50,12 +50,13 @@ Kasutaja saab kirjutada üles oma toitumist. - Kairit
         Tähtaeg: 09.04    
 
 # Raport tehtud tööde kohta teise iteratsiooni raames:
-Kairit - Toitumise üles märkimise võimalus. Rakenduse väliste treeningute üles märkimise võimalus. Vahearuande koostamine. Cookied.    
-Tanel - Toitumise üles märkimise võimalus. Treeningute üles märkimise võimalus. Burndown graafik. Cookied.    
-Raido - Toitumise ja treeningute üles märkimise võimalus. Treeningpäeviku tegemine. Cookied.  
+Kairit - Toitumise üles märkimise võimalus. Rakenduse väliste treeningute üles märkimise võimalus. Vahearuande koostamine. Cookied. Burndown graafik.      
+Tanel - Toitumise üles märkimise võimalus. Treeningute üles märkimise võimalus. Burndown graafik. Cookied.  Unit testid. Disain.        
+Raido - Toitumise ja treeningute üles märkimise võimalus. Treeningpäeviku tegemine. Cookied. Disain.    
 
 # Projekti seis/sisu ja probleemid:
-Oleme teise iteratisooniga graafikus. Teha on veel jäänud viimased pisiasjad. Teise iteratsiooni planeeritud funktsioonid on olemas ning töötavad.
+Oleme teise iteratisooniga graafikus. Teise iteratsiooni planeeritud funktsioonid on olemas ning töötavad.
+Probleeme on unit testidega. Me ei oska neid kirjutada. 
 
 # Meeskonna areng:
 Tunneme end ühtse meeskonnana ning meeskonnatöö sujub hästi. Oleme väga palju saanud teada tarkvaraarenduse kohta Aurelia ja Springbooti abil.
