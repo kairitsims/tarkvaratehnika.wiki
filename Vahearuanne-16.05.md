@@ -10,7 +10,7 @@ Kasutajaliidese disaini täiustamine. - Raido
 # Kolmas iteratsioon user storydena:
 
 * Kasutajana tahan ma üles kirjutada oma treeningu ja toitumisega seotud eesmärke.
-    -   Luua andmebaasi tabel, kuhu vastavad andmed salvestada.
+    -   Luua andmebaasi tabel, kuhu vastavad andmed salvestada.  
         Vastutaja: Raido    
         Mahuhinnang: 2h  
         Tähtaeg: 05.05  
@@ -23,7 +23,7 @@ Kasutajaliidese disaini täiustamine. - Raido
         Mahuhinnang: 6h  
         Tähtaeg: 05.05    
 * Kasutajana tahan ma üles märkida oma kaalu.
-    - Luua andmebaasi tabel, kuhu vastavad andmed salvestada.
+    - Luua andmebaasi tabel, kuhu vastavad andmed salvestada.  
         Vastutaja: Raido    
         Mahuhinnang: 2h  
         Tähtaeg: 05.05  
@@ -36,7 +36,7 @@ Kasutajaliidese disaini täiustamine. - Raido
         Mahuhinnang: 6h  
         Tähtaeg: 05.05  
 * Kasutajana tahan ma, et veebilehekülg oleks ilus ja seda oleks mugav kasutada.   
-    - Täiustada disaini.
+    - Täiustada disaini.  
         Vastutaja: Tanel  
         Mahuhinnang: 20h  
         Tähtaeg: 10.05      
