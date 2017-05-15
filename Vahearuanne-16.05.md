@@ -9,7 +9,7 @@ Kasutajaliidese disaini täiustamine. - Raido
 
 # Kolmas iteratsioon user storydena:
 
-* Kasutajana tahan ma üles kirjutada oma treeningu ja toitumisega seotud eesmärke.
+* Sisseloginud kasutajana tahan ma üles kirjutada oma treeningu ja toitumisega seotud eesmärke, et saaksin püstitada enda jaoks selged eesmärgid.
     -   Luua andmebaasi tabel, kuhu vastavad andmed salvestada.  
         Vastutaja: Raido    
         Mahuhinnang: 2h  
@@ -22,7 +22,7 @@ Kasutajaliidese disaini täiustamine. - Raido
         Vastutaja: Kairit  
         Mahuhinnang: 6h  
         Tähtaeg: 05.05    
-* Kasutajana tahan ma üles märkida oma kaalu.
+* Sisseloginud kasutajana tahan ma üles märkida oma kaalu, et saaksin ülevaate kaalu langemisest või tõusust.
     - Luua andmebaasi tabel, kuhu vastavad andmed salvestada.  
         Vastutaja: Raido    
         Mahuhinnang: 2h  
@@ -35,7 +35,7 @@ Kasutajaliidese disaini täiustamine. - Raido
         Vastutaja: Kairit    
         Mahuhinnang: 6h  
         Tähtaeg: 05.05  
-* Kasutajana tahan ma, et veebilehekülg oleks ilus ja seda oleks mugav kasutada.   
+* Sisseloginud kasutajana tahan ma, et veebilehekülg oleks ilus ja seda oleks mugav kasutada, et mul oleks veebilehte meeldiv kasutada ja tahaksin siia ka teine kord tagasi tulla.   
     - Täiustada disaini.  
         Vastutaja: Tanel  
         Mahuhinnang: 20h  
@@ -43,9 +43,10 @@ Kasutajaliidese disaini täiustamine. - Raido
 
 # Raport tehtud tööde kohta kolmanda iteratsiooni raames:
 Kairit - Eesmärkide ja kaalu lisamine. Aruanded. Burndown. Testid.     
-Tanel -  Eesmärkide ja kaalu lisamine. Disain. Testid.        
-Raido -  Eesmärkide ja kaalu lisamine. Küsitlus. Testid.  
+Tanel -  Eesmärkide ja kaalu lisamine. Disain. Diagrammid ja aruande täiendamine. Testid.        
+Raido -  Eesmärkide ja kaalu lisamine. Kasutajaküsitlus. Testid.  
 
 # Projekti seis/sisu ja probleemid:
-Oleme kolmanda iteratisooniga graafikus. Kõik kolmanda iteratsiooni planeeritud funktsioonid on olemas ning töötavad.
+Oleme kolmanda iteratisooniga graafikus. Kõik kolmanda iteratsiooni planeeritud funktsioonid on olemas ning töötavad.  
+Töötav rakendus on valmis.
  
