@@ -1,0 +1,2 @@
+Tegu on fitness rakendusega, kus on kasutajaks registreerimise võimalus.  
+Peale kasutajaks registreerumist on võimalik vaadata erinevatele lihasgruppidele suunatud harjutusi (käte, jalgade, soojendus, kõhulihaste, biitsepsi ja jalgade harjutusi).
