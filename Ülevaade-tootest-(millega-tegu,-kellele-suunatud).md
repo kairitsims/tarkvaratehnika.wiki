@@ -3,4 +3,4 @@ Peale kasutajaks registreerumist on võimalik vaadata erinevatele lihasgruppidel
 
 Rakendus salvetab rakenduses tehtud harjutused andmebaasi ning märgib üles ka harjutuse tegemise kellaaja ja kuupäeva. Lisaks on võimalik märkida üles rakendusväliseid treeningud (nt ujumine) ning seeläbi oma treeningharjumuste üle päevikut pidada.  
 
-Rakendusete lisavõimaluste hulka kuulub toitumispäeviku pidamine, kaalu üles märkimise võimalus, eesmärkide püstitamise võimalus
+Rakendusete lisavõimaluste hulka kuulub toitumispäeviku pidamine, kaalu üles märkimise võimalus ja eesmärkide püstitamise võimalus.
