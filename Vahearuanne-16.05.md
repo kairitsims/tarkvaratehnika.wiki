@@ -1,11 +1,11 @@
 # Kolmas iteratsioon: 
 Kolmandas iteratsioonis lisatakse viimased detailid nagu eesmärkide seadmine ja kaalu jälgimine.
 
-Kasutaja saab üles kirjutada oma treeningu ja toitumisega seotud eesmärke. - Tanel
+Kasutaja saab üles kirjutada oma treeningu ja toitumisega seotud eesmärke. - Kairit, Raido
 
-Kasutaja saab üles märkida oma kaalu. - Kairit
+Kasutaja saab üles märkida oma kaalu. - Kairit, Tanel
 
-Kasutajaliidese disaini täiustamine. - Raido
+Kasutajaliidese disaini täiustamine. - Tanel
 
 # Kolmas iteratsioon user storydena:
 
